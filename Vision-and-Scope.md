@@ -92,7 +92,10 @@ Recipe, ingredients, and nutritional information
 
 ***
 
-References
+# References
+
 [Food Network Kitchen Review](https://www.wired.com/review/food-network-kitchen/)
+
 [Kitchen Stories Review](https://www.stuff.tv/review/app-of-the-week-kitchen-stories-review/)
+
 [Food API](https://spoonacular.com/food-api)

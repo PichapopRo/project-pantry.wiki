@@ -1,8 +1,23 @@
 # Personalised Pantry Project Plan
 This project will produce a web application to help those lacking cooking skills that satisfy the requirements specified in [Project Vision and Scope](). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
 
+# Statement of Work
+To be added
+
 # Development Process
 The development will use an Agile process with 6 days for each iteration. Each iteration has the length of a sprint.
+
+# Project Documents
+Project documents and technical documents are stored in the project wiki on GitHub.
+
+Project documents include:
+[Project Plan](https://github.com/knilios/ku-polls/wiki/Project-Plan)
+[Requirements](https://github.com/knilios/ku-polls/wiki/Requirement)
+[Vision and Scope](https://github.com/knilios/ku-polls/wiki/Vision-and-Scope) statement
+Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration.
+
+The GitHub issue tracker is used to record defects and other issues.
+
 
 # Workflow
 
@@ -19,6 +34,10 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 - Use GitHub Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 
+# Timeline
+To be added
+## Milestone
+To be added
 
-
-
+# Reference
+- [Mr."Fatalai Jon"'s sample project plan](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-project-plan.md)

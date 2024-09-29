@@ -20,12 +20,6 @@ The GitHub issue tracker is used to record defects and other issues.
 
 
 # Workflow
-|Week|Major Work and Features|
-|----|-----------------------|
-| 1  | Create Project plan   |
-|    | Design Domain Model   |
-|    | Design UI             |
-
 Each iteration will start on Monday and end on Saturday. On day 7 of each week, there will be a retrospective meeting after the end of each iteration.
 
 - A goal for the iteration is reaching at least 1 milestone defined and written below.
@@ -41,7 +35,11 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 - MURAL is used to record new user stories.
 
 # Timeline
-To be added
+|Week|Major Work and Features|
+|----|-----------------------|
+| 1  | Create Project plan   |
+|    | Design Domain Model   |
+|    | Design UI             |
 ## Milestone
 To be added
 

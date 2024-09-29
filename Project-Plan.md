@@ -33,6 +33,7 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 - The application is written in Python using Django web framework and Bootstrap for frontend
 - Use GitHub Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
+- MURAL is used to record new user stories.
 
 # Timeline
 To be added

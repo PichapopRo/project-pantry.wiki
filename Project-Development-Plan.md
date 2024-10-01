@@ -31,7 +31,8 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 
 ## Technology and Tools
 
-- The application is written in Python using Django web framework and Bootstrap for frontend
+- The application is written in Python using Django web framework and Bootstrap for frontend.
+- GitHub workflow is used for workflow management.
 - Use GitHub Wiki for project documents.
 - Github Project for backlog, task planning, and iteration task boards.
 - MURAL is used to record new user stories.

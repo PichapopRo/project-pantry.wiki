@@ -1,5 +1,5 @@
 # Personalised Pantry Project Development Plan
-This project will produce a web application to help those who lack of cooking skills that satisfy the requirements specified in [Project Vision and Scope](). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
+This project will produce a web application to help those lacking cooking skills that satisfy the requirements specified in [Project Vision and Scope](Vision-and-Scope). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Statement of Work
 To be added
@@ -11,9 +11,9 @@ The development will use an Agile process with 6 days for each iteration. Each i
 Project documents and technical documents are stored in the project wiki on GitHub.
 
 Project documents include:
-[Project Development Plan](/Project-Development-Plan)
-[Requirements](/Requirements)
-[Vision and Scope](/Vision-and-Scope) statement
+[Project Development Plan](Project-Development-Plan)
+[Requirements](Requirements)
+[Vision and Scope](Vision-and-Scope) statement
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration.
 
 The GitHub issue tracker is used to record defects and other issues.

@@ -11,9 +11,10 @@ The development will use an Agile process with 6 days for each iteration. Each i
 Project documents and technical documents are stored in the project wiki on GitHub.
 
 Project documents include:
-[Project Development Plan](Project-Development-Plan)
-[Requirements](Requirements)
-[Vision and Scope](Vision-and-Scope) statement
+- [Project Development Plan](Project-Development-Plan)
+- [Requirements](Requirements)
+- [Vision and Scope statement](Vision-and-Scope)
+
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration.
 
 The GitHub issue tracker is used to record defects and other issues.

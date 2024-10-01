@@ -1,4 +1,4 @@
-#Project Pantry
+# Project Pantry
 ## About
 Project Pantry aims to assist people in their daily cooking routine.
 # Project Documents

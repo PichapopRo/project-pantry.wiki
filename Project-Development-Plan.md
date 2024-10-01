@@ -12,7 +12,7 @@ Project documents and technical documents are stored in the project wiki on GitH
 
 Project documents include:
 [Project Development Plan](https://github.com/PichapopRo/project-pantry/wiki/Project-Development-Plan)
-[Requirements](https://github.com/PichapopRo/project-pantry/wiki/Requirement)
+[Requirements](https://github.com/PichapopRo/project-pantry/wiki/Requirements)
 [Vision and Scope](https://github.com/PichapopRo/project-pantry/wiki/Vision-and-Scope) statement
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration.
 

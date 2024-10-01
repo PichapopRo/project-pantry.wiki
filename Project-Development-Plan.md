@@ -45,5 +45,8 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 ## Milestone
 To be added
 
+## Coding Guidelines
+To be added.
+
 ## Reference
 - [Mr."Fatalai Jon"'s sample project plan](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-project-plan.md)

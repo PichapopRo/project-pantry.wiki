@@ -70,13 +70,6 @@ Recipe, ingredients, and nutritional information
 **Scalability issues**: The app may need help to handle a large number of users or complex recipe recommendations.
 
 
-# Possible Risk
-
-**Security and Privacy**: To share recipes and give others suggestions, a user has to register using email. If data leaks, the leaker will know the user’s email which could lead to many issues.
-
-**Scalability issues**: The app may need help to handle a large number of users or complex recipe recommendations.
-
-
 # References
 
 [Food Network Kitchen Review](https://www.wired.com/review/food-network-kitchen/)

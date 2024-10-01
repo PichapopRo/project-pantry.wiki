@@ -27,7 +27,7 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 - Major work for iteration is defined and recorded in the Iteration Plan.
 - The Iteration plan includes each iteration's goal and will add major work at the beginning of the iteration.
 - Tasks are defined and written in the Project Backlog on GitHub.
-- During work, we will use Discord to communicate with team members.
+- During work, we will use the project's Discord server to communicate with team members.
 
 ## Technology and Tools
 

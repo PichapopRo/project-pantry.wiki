@@ -25,7 +25,7 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 
 - A goal for the iteration is reaching at least 1 milestone defined and written below.
 - Major work for iteration is defined and recorded in the Iteration Plan.
-- The Iteration plan includes each iteration's goal and major work will be added at the beginning of the iteration.
+- The Iteration plan includes each iteration's goal and will add major work at the beginning of the iteration.
 - Tasks are defined and written in the Project Backlog on GitHub.
 - During work, we will use Discord to communicate with team members.
 
@@ -36,6 +36,7 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 - Github Project for backlog, task planning, and iteration task boards.
 - MURAL is used to record new user stories.
 - Discord is used to communicate with team members.
+- Google Calendar is used to record the schedules of the group.
 
 ## Timeline
 |Week|Major Work and Features|

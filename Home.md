@@ -4,5 +4,5 @@ Project Pantry aims to assist people in their daily cooking routine.
 # Project Documents
 1. [Vision and Scope](Vision-and-Scope)
 2. [Requirements](Requirements)
-3. [Project Plan](Project-Plan)
+3. [Project Development Plan](Project-Development-Plan)
 4. [User stories](User-stories)

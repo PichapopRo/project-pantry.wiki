@@ -1,5 +1,5 @@
 # Personalised Pantry Project Development Plan
-This project will produce a web application to help those lacking cooking skills that satisfy the requirements specified in [Project Vision and Scope](). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
+This project will produce a web application to help those who lack of cooking skills that satisfy the requirements specified in [Project Vision and Scope](). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Statement of Work
 To be added

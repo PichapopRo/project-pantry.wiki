@@ -1,8 +1,9 @@
 # Personalised Pantry Project Development Plan
-This project will produce a web application to help those lacking cooking skills that satisfy the requirements specified in [Project Vision and Scope](Vision-and-Scope). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
+Revised: 7 Oct 2024
+
 
 ## Statement of Work
-To be added
+This project will produce a web application to help those lacking cooking skills that satisfy the requirements specified in [Project Vision and Scope](Vision-and-Scope). The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 The development will use an Agile process with 6 days for each iteration. Each iteration has the length of a sprint.
@@ -45,11 +46,21 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 | 1  | Create Project plan   |
 |    | Design Domain Model   |
 |    | Design UI             |
+|2| Integrate data from API|
+||User can see all recipes|
+||User can see all recipe details|
+||User can see all steps|
+||User can log in and sign in|
 ## Milestone
-To be added
+|Iteration|Milestone|
+|----|-----------------------|
+| 1  | Create starter code  |
+|    | User can login and sign in  |
+|    | User can see recipe detail  |
+||User can navigate through all pages|
 
 ## Coding Guidelines
-To be added.
+Will be implement according to [Coding Guideline](Coding-Guidelines)
 
 ## Reference
 - [Mr."Fatalai Jon"'s sample project plan](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-project-plan.md)

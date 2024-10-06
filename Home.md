@@ -6,3 +6,5 @@ Project Pantry aims to assist people in their daily cooking routine.
 2. [Requirements](Requirements)
 3. [Project Development Plan](Project-Development-Plan)
 4. [User stories](User-stories)
+# Iteration Plan
+- [Iteration 1](Iteration-1-Plan)

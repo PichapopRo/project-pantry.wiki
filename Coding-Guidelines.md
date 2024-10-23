@@ -19,5 +19,5 @@ def somefunction(text:str) -> str:
     :return: Description of the return data.
     """
 ```
-- variable name must be all lower case and use "_" as space
-- Branch name must be all lowercase and use "-" as space
+- variable name: Snake case
+- Branch name: Kebab case

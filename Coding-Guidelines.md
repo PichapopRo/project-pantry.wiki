@@ -23,7 +23,7 @@ class GetData:
 
 ## Using sphinx style docstrings
 ```py
-def somefunction(text:str) -> str:
+def some_function(text:str) -> str:
     """
     Description of the function. (The next line must be left blank.)
     

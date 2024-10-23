@@ -1,5 +1,5 @@
 # Code Quality
-- Coverage must be used.
+- Code coverage must be >= 70%
 - Each function must be less than 65 lines.
 - The function must only do 1 thing at a time (which is what the name or docstring suggests).
 - No useless commented code.

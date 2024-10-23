@@ -1,7 +1,7 @@
-> Not solidified
 ## Goal
 - Finish every task from the previous iterations
 - All tests for the backend classes (Proxy, Builder, and model classes) are implemented.
+- UI improvement
 
 ## Milestones
 - Users can search for recipes by using the keyword.

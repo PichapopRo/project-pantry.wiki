@@ -1,4 +1,3 @@
-# Coding Guideline
 ## Naming Convention
 - Using Pascal case in Class naming.
 - Using Kebab case in branch naming.

@@ -48,5 +48,6 @@ def some_function(text:str) -> str:
 - The test must be in a separate file for each class
 
 ## Additional Guidelines
+- Each function must have <= 100 lines.
 - No useless commented code.
 - The function must only do 1 thing at a time (which is what the name or docstring suggests).

@@ -24,7 +24,7 @@ Many people are interested in cooking but have given up on this hobby because it
 - Users can choose recipes based on their cooking experience, from beginner to advanced.
 - The app can help users plan meals for the week based on their preferences and diet needs.
 - Users can view the nutritional information for each recipe, including calories, protein, carbohydrates, and fat.
-- Users can receive a chef roll by posting their recipe.
+- Users can receive a chef role by posting their recipe.
 
 
 # Unique Feature (Additional Idea)

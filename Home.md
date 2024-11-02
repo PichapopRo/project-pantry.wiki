@@ -10,6 +10,7 @@ Project Pantry aims to assist people in their daily cooking routine.
 - [Meeting note](Meeting-notes)
 - [Coding Guideline](Coding-Guidelines)
 - [Domain Diagram](Domain-Diagram)
+- [Class Diagram](Class-Diagram)
 - [Retrospective note](Retrospective-note)
 
 # Iteration Plan

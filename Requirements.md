@@ -3,7 +3,7 @@
 - The recipe list will be shown for all users
 - Guests can search for a recipe
 - Users can post the recipe for others
-- Users can add the recipe following the given template
+- Users can add the recipe.
 - The equipment needed for the recipe will be shown
 ## Good to have (Medium Priority):
 - Users can favorite the posted recipe

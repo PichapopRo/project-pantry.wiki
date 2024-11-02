@@ -10,7 +10,7 @@
 - User will be able to see all their favorite recipes
 - Users can sort recipes
 - Users can see the approximate nutrition for each recipe.
-- Alternative equipment will be shown if the user does not have the specified equipment.
+- Alternative equipment and ingredients will be shown if the user does not have the specified equipment or ingredient.
 ## Can be deferred (Low Priority)
 - Difficulty will be sorted
 - Users can randomly select a recipe

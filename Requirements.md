@@ -16,8 +16,8 @@
 - Users can randomly select a recipe
 - Difficulty will be indicated in the recipe
 # Non-functional Requirements
-- User can search for their desire cooking recipe
-- User can post their own recipe
+- User can search for their desired cooking recipe
+- User can post their recipe
 - User can keep their favorite recipe for searching
-- User can random recipe from all the recipe contain in the database
+- User can random recipe from all the recipes contained in the database
 - User can sort and filter to match their preferences

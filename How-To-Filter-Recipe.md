@@ -16,6 +16,7 @@ The supported parameters are:
 ```py
 param.offset = 34 # Enter Your number here
 ```
+NOTE: The offset starts at 1.
 - number - The amount of the recipes you want. It must be specified during the initialization. You can edit by:
 ```py
 param.number = 10 # Enter you number here

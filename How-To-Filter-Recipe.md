@@ -68,6 +68,7 @@ for recipe_facade in your_filtered_list:
     recipe_facade.name # Recipe name
     recipe_facade.id # Recipe's Spoonacular ID
     recipe_facade.picture # Recipe's picture URL
+    recipe_facade.favorite # Number of people who put the recipe in their favorite list.
 ```
 #### Retrieving the whole Recipe object
 You can use this option when the Recipe object is needed. For example, when the user wants to view the entire recipe. This can be done by:

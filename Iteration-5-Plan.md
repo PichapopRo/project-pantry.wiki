@@ -18,4 +18,3 @@
 - Recipe can be added to database
 - chef badge is visible for users
 - Some tests is added
-- 

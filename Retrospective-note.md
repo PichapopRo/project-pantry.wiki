@@ -8,3 +8,5 @@
 [Retrospective note](https://docs.google.com/document/d/1s4XmbMXZBwp3BvHy72uVgZfr1PKAPeB6smCrIgmu2pA/edit?usp=sharing) - 3/11/2024
 ## Iteration 5
 [Retrospective note](https://docs.google.com/document/d/1NkgsCHM-O8NVjdYQv4GYsgEP_2R_ltB4_DOGXD5chZM/edit?usp=sharing) - 10/11/2024
+## Iteration 6
+[Retrospective note](https://docs.google.com/document/d/1mqzuqIETkOqMnTNWzHkIOcw4MjhWlLU4U9hA4L92LOQ/edit?usp=sharing) - 18/11/2024

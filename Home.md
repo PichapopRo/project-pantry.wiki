@@ -20,3 +20,4 @@ Project Pantry aims to assist people in their daily cooking routine.
 - [Iteration 4](Iteration-4-Plan)
 - [Iteration 5](Iteration-5-Plan)
 - [Iteration 6](Iteration-6-Plan)
+- [Iteration 7](Iteration-7-Plan)

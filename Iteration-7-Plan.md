@@ -13,7 +13,7 @@
 
 ## Features
 - Alternative ingredients can be provided
-- Filter and sort recipe
+- Filter and recipe
 
 ## Acceptance criteria
 - User can apply filter and sort recipe

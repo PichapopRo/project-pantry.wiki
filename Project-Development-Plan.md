@@ -51,6 +51,22 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 ||User can see all recipe details|
 ||User can see all steps|
 ||User can log in and sign in|
+|3| Search keyword|
+||Filter for recipe|
+||User can see all steps|
+||User can log in and sign in|
+|4| Add recipe to favourite|
+||create recipe|
+||Multiple value filter|
+|5| Add recipe to the database|
+||Chef badge|
+||Add recipe page|
+|6| Alternative ingredients can be provided|
+||Filter recipe|
+|7| Alternative ingredients can be provided|
+||Filter recipe|
+||Deployed application|
+
 ## Milestone
 |Iteration|Milestone|
 |----|-----------------------|
@@ -58,6 +74,31 @@ Each iteration will start on Monday and end on Saturday. On day 7 of each week, 
 |    | User can login and sign in  |
 |    | User can see recipe detail  |
 ||User can navigate through all pages|
+|2| All the Iteration 1 tasks are done|
+||Search recipe by using keyword|
+||Filter out recipe they don't want|
+||Sort recipe by their own criteria|
+|3| Search for recipes by using the keyword|
+||Filter out recipes they don't want|
+||Sort recipes by their criteria|
+||The UI resembles the mock-up UI|
+|4|Favourite the recipe|
+||Filter is functional with many values|
+||Create recipe|
+||Add more tests|
+|5| Page for adding new recipe|
+||Attached badge for posting recipes|
+||More test added to the file|
+|6| User can Filter recipe|
+||User can ask for alternative ingredients|
+||Documents are updated|
+||More tests added|
+|7| User can Filter recipe|
+||User can ask for alternative ingredients|
+||Documents are updated|
+||More tests added|
+||Deployed application|
+
 
 ## Coding Guidelines
 Will be implement according to [Coding Guideline](Coding-Guidelines)

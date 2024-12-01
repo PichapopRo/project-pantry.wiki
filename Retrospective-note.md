@@ -10,3 +10,7 @@
 [Retrospective note](https://docs.google.com/document/d/1NkgsCHM-O8NVjdYQv4GYsgEP_2R_ltB4_DOGXD5chZM/edit?usp=sharing) - 10/11/2024
 ## Iteration 6
 [Retrospective note](https://docs.google.com/document/d/1mqzuqIETkOqMnTNWzHkIOcw4MjhWlLU4U9hA4L92LOQ/edit?usp=sharing) - 18/11/2024
+## Iteration 7
+[Retrospective note](https://docs.google.com/document/d/1G-3NGrqG9MlKFu-lMfZjkTBNG-Pj0QnHKIaRq9nJKlE/edit?usp=sharing) - 24/11/2024
+## Bug bounty week
+[Retrospective note](https://docs.google.com/document/d/1rks9cOtyvfjXO3BwnGIaeK0nb8KGRwm3clSsILSTgr0/edit?usp=sharing) - 1/12/2024
